@@ -1,4 +1,4 @@
-# How to implement a rollback database when the fork chain appears on EOS?
+# How to implement rollback database when the fork-chain appears on EOS?
 
 **1. Which fork-chain?**
 
