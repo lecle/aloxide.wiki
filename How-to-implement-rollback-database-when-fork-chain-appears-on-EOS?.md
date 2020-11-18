@@ -27,3 +27,10 @@ At the time, fork-chain detected we will get data from the History table and rev
 
 Please check it at https://github.com/lecle/aloxide/pull/121
 
+***
+
+_References_
+
+[Everything you wanted to know about EOS forks but were afraid to ask](https://medium.com/@WORBLI/everything-you-wanted-to-know-about-forks-but-were-afraid-to-ask-932259652b71)
+
+[Understanding the EOSIO code fork chain](https://medium.com/eosys/understanding-the-eosio-code-fork-chain-19114758d09d)
